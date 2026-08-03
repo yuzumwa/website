@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+.home{
+    max-width:1100px;
+    margin:auto;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.home h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.home p{
+    font-size:20px;
+    line-height:1.7;
+    color:#d3d3d3;
+    max-width:800px;
+    margin:auto;
+}
+
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    padding:15px 40px;
+    background:#c71f1f;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-size:20px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ff0000;
+}
+
+.home h2{
+    margin-top:70px;
+    font-size:38px;
+}
+
+.brands{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:35px;
+}
+
+.brand-card{
+    width:250px;
+    padding:35px;
+    background:#1d1d1d;
+    border-radius:15px;
+    font-size:24px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.brand-card:hover{
+    transform:translateY(-10px);
+    background:#c71f1f;
+}
